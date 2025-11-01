@@ -1,0 +1,273 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+---
+
+<Layout title="Checkout - VÉRTICE Natural Protein Bars" description="Complete your order for VÉRTICE natural protein bars. Secure checkout with multiple payment options.">
+  <Header />
+  
+  <section class="min-h-screen bg-gray-50 py-8">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl font-bold text-vertice-black mb-8">Checkout</h1>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Order Summary -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+          <h2 class="text-xl font-semibold text-vertice-black mb-4">Order Summary</h2>
+          
+          <div id="checkout-items" class="space-y-4 mb-6">
+            <!-- Items will be populated by JavaScript -->
+          </div>
+          
+          <div class="border-t pt-4">
+            <div class="flex justify-between items-center mb-2">
+              <span class="text-gray-600">Subtotal:</span>
+              <span id="subtotal">$0.00</span>
+            </div>
+            <div class="flex justify-between items-center mb-2">
+              <span class="text-gray-600">Shipping:</span>
+              <span id="shipping">$200.00</span>
+            </div>
+            <div class="flex justify-between items-center text-lg font-semibold">
+              <span>Total:</span>
+              <span id="total">$0.00</span>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Checkout Form -->
+        <div class="bg-white rounded-lg shadow-md p-6">
+          <h2 class="text-xl font-semibold text-vertice-black mb-6">Payment & Delivery</h2>
+          
+          <form id="checkout-form" class="space-y-6">
+            <!-- Delivery Information -->
+            <div>
+              <h3 class="text-lg font-medium text-vertice-black mb-4">Delivery Information</h3>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                  <label for="firstName" class="block text-sm font-medium text-gray-700 mb-1">First Name</label>
+                  <input type="text" id="firstName" name="firstName" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-vertice-green">
+                </div>
+                <div>
+                  <label for="lastName" class="block text-sm font-medium text-gray-700 mb-1">Last Name</label>
+                  <input type="text" id="lastName" name="lastName" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-vertice-green">
+                </div>
+              </div>
+              
+              <div class="mt-4">
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                <input type="email" id="email" name="email" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-vertice-green">
+              </div>
+              
+              <div class="mt-4">
+                <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone</label>
+                <input type="tel" id="phone" name="phone" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-vertice-green">
+              </div>
+              
+              <div class="mt-4">
+                <label for="address" class="block text-sm font-medium text-gray-700 mb-1">Address (Montevideo only)</label>
+                <input type="text" id="address" name="address" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-vertice-green" placeholder="Street address">
+              </div>
+              
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                <div>
+                  <label for="neighborhood" class="block text-sm font-medium text-gray-700 mb-1">Neighborhood</label>
+                  <select id="neighborhood" name="neighborhood" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-vertice-green">
+                    <option value="">Select neighborhood</option>
+                    <option value="centro">Centro</option>
+                    <option value="pocitos">Pocitos</option>
+                    <option value="punta-carretas">Punta Carretas</option>
+                    <option value="cordon">Cordón</option>
+                    <option value="parque-rodo">Parque Rodó</option>
+                    <option value="tres-cruces">Tres Cruces</option>
+                    <option value="la-blanqueada">La Blanqueada</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="deliveryTime" class="block text-sm font-medium text-gray-700 mb-1">Preferred Delivery</label>
+                  <select id="deliveryTime" name="deliveryTime" required class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-vertice-green">
+                    <option value="">Select time</option>
+                    <option value="morning">Morning (9-12)</option>
+                    <option value="afternoon">Afternoon (12-18)</option>
+                    <option value="evening">Evening (18-21)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Payment Methods -->
+            <div>
+              <h3 class="text-lg font-medium text-vertice-black mb-4">Payment Method</h3>
+              
+              <div class="space-y-3">
+                <label class="flex items-center">
+                  <input type="radio" name="paymentMethod" value="stripe" class="mr-3" checked>
+                  <span class="text-sm font-medium text-gray-700">Credit/Debit Card</span>
+                  <div class="ml-auto flex space-x-2">
+                    <img src="https://js.stripe.com/v3/fingerprinted/img/visa-729c05c240c4bdb47b03ac81d9945bfe.svg" alt="Visa" class="h-6">
+                    <img src="https://js.stripe.com/v3/fingerprinted/img/mastercard-4d8844094130711885b5e41b28c9848f.svg" alt="Mastercard" class="h-6">
+                  </div>
+                </label>
+                
+                <label class="flex items-center">
+                  <input type="radio" name="paymentMethod" value="mercado-pago" class="mr-3">
+                  <span class="text-sm font-medium text-gray-700">Mercado Pago</span>
+                  <span class="ml-auto text-xs text-gray-500">(Coming Soon)</span>
+                </label>
+                
+                <label class="flex items-center">
+                  <input type="radio" name="paymentMethod" value="prex" class="mr-3">
+                  <span class="text-sm font-medium text-gray-700">Prex</span>
+                  <span class="ml-auto text-xs text-gray-500">(Coming Soon)</span>
+                </label>
+                
+                <label class="flex items-center">
+                  <input type="radio" name="paymentMethod" value="bank-transfer" class="mr-3">
+                  <span class="text-sm font-medium text-gray-700">Bank Transfer</span>
+                  <span class="ml-auto text-xs text-gray-500">(Coming Soon)</span>
+                </label>
+              </div>
+            </div>
+            
+            <!-- Stripe Payment Element -->
+            <div id="payment-element" class="hidden">
+              <!-- Stripe Elements will create form elements here -->
+            </div>
+            
+            <!-- Storage Instructions -->
+            <div class="bg-amber-50 border border-amber-200 rounded-lg p-4">
+              <h4 class="font-medium text-amber-800 mb-2">📦 Storage Instructions</h4>
+              <p class="text-sm text-amber-700">
+                Keep bars in freezer for up to 3 months or refrigerate for up to 7 days. 
+                Allow 10-15 minutes to thaw before enjoying.
+              </p>
+            </div>
+            
+            <!-- Submit Button -->
+            <button 
+              type="submit" 
+              id="submit-btn"
+              class="w-full bg-vertice-green text-white py-3 px-6 rounded-lg font-semibold hover:bg-green-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+            >
+              Complete Order
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  import { loadStripe } from '@stripe/stripe-js';
+  
+  // Initialize Stripe (you'll need to replace with your actual publishable key)
+  const stripePromise = loadStripe('pk_test_...');
+  
+  let cart: Array<{id: string, name: string, price: number, quantity: number}> = [];
+  
+  // Load cart and display order summary
+  function loadCartSummary() {
+    const savedCart = localStorage.getItem('vertice-cart');
+    if (savedCart) {
+      cart = JSON.parse(savedCart);
+      displayOrderSummary();
+    } else {
+      // Redirect to products if cart is empty
+      window.location.href = '/products';
+    }
+  }
+  
+  function displayOrderSummary() {
+    const checkoutItems = document.getElementById('checkout-items');
+    const subtotalEl = document.getElementById('subtotal');
+    const totalEl = document.getElementById('total');
+    
+    if (!checkoutItems || !subtotalEl || !totalEl) return;
+    
+    if (cart.length === 0) {
+      window.location.href = '/products';
+      return;
+    }
+    
+    // Display items
+    checkoutItems.innerHTML = cart.map(item => `
+      <div class="flex justify-between items-center">
+        <div>
+          <h4 class="font-medium text-vertice-black">${item.name}</h4>
+          <p class="text-sm text-gray-600">Quantity: ${item.quantity}</p>
+        </div>
+        <div class="text-right">
+          <p class="font-medium">$${((item.price * item.quantity) / 100).toFixed(2)}</p>
+        </div>
+      </div>
+    `).join('');
+    
+    // Calculate totals
+    const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+    const shipping = 20000; // $200.00 in cents
+    const total = subtotal + shipping;
+    
+    subtotalEl.textContent = `$${(subtotal / 100).toFixed(2)}`;
+    totalEl.textContent = `$${(total / 100).toFixed(2)}`;
+  }
+  
+  // Initialize checkout form
+  async function initializeCheckout() {
+    loadCartSummary();
+    
+    const form = document.getElementById('checkout-form');
+    const paymentElement = document.getElementById('payment-element');
+    
+    if (!form || !paymentElement) return;
+    
+    // Handle payment method selection
+    const paymentMethodInputs = document.querySelectorAll('input[name="paymentMethod"]');
+    paymentMethodInputs.forEach(input => {
+      input.addEventListener('change', (e) => {
+        const target = e.target as HTMLInputElement;
+        if (target.value === 'stripe') {
+          paymentElement.classList.remove('hidden');
+          // Initialize Stripe Elements here when you have your keys
+        } else {
+          paymentElement.classList.add('hidden');
+        }
+      });
+    });
+    
+    // Handle form submission
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const formData = new FormData(form);
+      const paymentMethod = formData.get('paymentMethod');
+      
+      if (paymentMethod === 'stripe') {
+        // Handle Stripe payment
+        await handleStripePayment(formData);
+      } else {
+        // Handle other payment methods (show instructions)
+        handleAlternativePayment(paymentMethod as string);
+      }
+    });
+  }
+  
+  async function handleStripePayment(formData: FormData) {
+    // This would integrate with your Stripe backend
+    alert('Stripe integration requires backend setup. Please contact us directly for now.');
+  }
+  
+  function handleAlternativePayment(method: string) {
+    const methodNames = {
+      'mercado-pago': 'Mercado Pago',
+      'prex': 'Prex',
+      'bank-transfer': 'Bank Transfer'
+    };
+    
+    alert(`${methodNames[method as keyof typeof methodNames]} payment option coming soon. Please contact us directly to complete your order.`);
+  }
+  
+  // Initialize when page loads
+  document.addEventListener('DOMContentLoaded', initializeCheckout);
+</script>

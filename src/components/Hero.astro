@@ -1,0 +1,64 @@
+---
+// Hero section component
+---
+
+<section class="relative bg-gradient-to-b from-vertice-beige to-vertice-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Content -->
+      <div class="text-center lg:text-left">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-vertice-black mb-6">
+          VÉRTICE
+        </h1>
+        <p class="text-xl md:text-2xl text-vertice-green mb-6 font-medium">
+          The bar that elevates your nutrition
+        </p>
+        <p class="text-lg text-gray-700 mb-8 max-w-lg">
+          Simple, natural, and functional protein bars made with high-quality ingredients. 
+          No added sugar, no preservatives — just pure nutrition to fuel your best self.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <a href="/products" class="btn-primary text-center">
+            Shop Now
+          </a>
+          <a href="/about" class="btn-secondary text-center">
+            Learn More
+          </a>
+        </div>
+      </div>
+      
+      <!-- Hero Image Placeholder -->
+      <div class="relative">
+        <div class="bg-gradient-to-br from-vertice-gold to-vertice-green rounded-2xl h-96 lg:h-[500px] flex items-center justify-center shadow-xl">
+          <div class="text-center text-vertice-white">
+            <div class="w-24 h-24 mx-auto mb-4 bg-vertice-white/20 rounded-full flex items-center justify-center">
+              <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <p class="text-lg font-medium">Hero Image Placeholder</p>
+            <p class="text-sm opacity-80">Product photography coming soon</p>
+          </div>
+        </div>
+        
+        <!-- Floating nutrition highlights -->
+        <div class="absolute -top-4 -right-4 bg-vertice-white rounded-lg shadow-lg p-4 transform rotate-3">
+          <p class="text-sm font-bold text-vertice-black">28g</p>
+          <p class="text-xs text-gray-600">High-Quality Protein</p>
+        </div>
+        
+        <div class="absolute -bottom-4 -left-4 bg-vertice-white rounded-lg shadow-lg p-4 transform -rotate-3">
+          <p class="text-sm font-bold text-vertice-black">0g</p>
+          <p class="text-xs text-gray-600">Added Sugar</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+    <svg class="w-6 h-6 text-vertice-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+    </svg>
+  </div>
+</section>

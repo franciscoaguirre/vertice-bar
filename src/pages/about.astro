@@ -1,0 +1,200 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+---
+
+<Layout title="About VÉRTICE - Our Story" description="Learn about VÉRTICE's mission to create simple, natural, and functional protein bars. Discover our philosophy of conscious nutrition.">
+  <Header />
+  
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-b from-vertice-beige to-vertice-white py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-vertice-black mb-6">
+        About VÉRTICE
+      </h1>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Simple is better. This is the philosophy that drives everything we do at VÉRTICE.
+      </p>
+    </div>
+  </section>
+  
+  <!-- Our Story -->
+  <section class="py-16 bg-vertice-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold text-vertice-black mb-6">
+            Our Story
+          </h2>
+          <div class="space-y-4 text-gray-700">
+            <p>
+              VÉRTICE was born from a simple belief: nutrition shouldn't be complicated. 
+              In a world full of processed foods with unpronounceable ingredients, 
+              we decided to take a different path.
+            </p>
+            <p>
+              Our name, VÉRTICE, represents the peak point where simplicity meets 
+              functionality. It's that perfect balance where natural ingredients 
+              come together to create something that not only nourishes your body 
+              but also satisfies your taste buds.
+            </p>
+            <p>
+              Every bar we create is a testament to our commitment to transparency, 
+              quality, and the belief that the best nutrition comes from nature itself.
+            </p>
+          </div>
+        </div>
+        
+        <div class="relative">
+          <div class="bg-gradient-to-br from-vertice-green to-vertice-gold rounded-2xl h-96 flex items-center justify-center shadow-xl">
+            <div class="text-center text-vertice-white">
+              <div class="w-24 h-24 mx-auto mb-4 bg-vertice-white/20 rounded-full flex items-center justify-center">
+                <svg class="w-12 h-12" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                </svg>
+              </div>
+              <p class="text-lg font-medium">Our Mission</p>
+              <p class="text-sm opacity-80">Fueling your best self, naturally</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Our Philosophy -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-vertice-black mb-4">
+          Our Philosophy
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Three core principles guide everything we do
+        </p>
+      </div>
+      
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Simple -->
+        <div class="text-center p-6">
+          <div class="w-20 h-20 bg-vertice-gold rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-10 h-10 text-vertice-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-vertice-black mb-4">Simple</h3>
+          <p class="text-gray-600">
+            Clean ingredient lists you can understand. No artificial fillers, 
+            no unnecessary additives, just pure nutrition.
+          </p>
+        </div>
+        
+        <!-- Natural -->
+        <div class="text-center p-6">
+          <div class="w-20 h-20 bg-vertice-green rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-10 h-10 text-vertice-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-vertice-black mb-4">Natural</h3>
+          <p class="text-gray-600">
+            Sourced from nature's finest ingredients. We believe the earth 
+            provides everything we need for optimal nutrition.
+          </p>
+        </div>
+        
+        <!-- Functional -->
+        <div class="text-center p-6">
+          <div class="w-20 h-20 bg-vertice-beige border-2 border-vertice-gold rounded-full flex items-center justify-center mx-auto mb-6">
+            <svg class="w-10 h-10 text-vertice-green" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+            </svg>
+          </div>
+          <h3 class="text-xl font-semibold text-vertice-black mb-4">Functional</h3>
+          <p class="text-gray-600">
+            Every ingredient serves a purpose. High-quality protein, 
+            sustained energy, and the nutrients your body craves.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Values -->
+  <section class="py-16 bg-vertice-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-vertice-black mb-4">
+          What We Stand For
+        </h2>
+      </div>
+      
+      <div class="space-y-8">
+        <div class="flex items-start">
+          <div class="flex-shrink-0 w-12 h-12 bg-vertice-gold rounded-full flex items-center justify-center mr-4">
+            <svg class="w-6 h-6 text-vertice-black" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-vertice-black mb-2">Transparency</h3>
+            <p class="text-gray-600">
+              We believe you have the right to know exactly what you're eating. 
+              Every ingredient is listed, every process is explained.
+            </p>
+          </div>
+        </div>
+        
+        <div class="flex items-start">
+          <div class="flex-shrink-0 w-12 h-12 bg-vertice-green rounded-full flex items-center justify-center mr-4">
+            <svg class="w-6 h-6 text-vertice-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-vertice-black mb-2">Quality First</h3>
+            <p class="text-gray-600">
+              We never compromise on quality. From sourcing to production, 
+              every step meets our highest standards.
+            </p>
+          </div>
+        </div>
+        
+        <div class="flex items-start">
+          <div class="flex-shrink-0 w-12 h-12 bg-vertice-beige border-2 border-vertice-gold rounded-full flex items-center justify-center mr-4">
+            <svg class="w-6 h-6 text-vertice-green" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1.41 15.09L6 12.5l1.41-1.41L10 13.67l6.59-6.59L18 8.5l-7.41 7.41z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="text-lg font-semibold text-vertice-black mb-2">Conscious Nutrition</h3>
+            <p class="text-gray-600">
+              Nutrition should support your lifestyle, not complicate it. 
+              We create products that fit into your life seamlessly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Call to Action -->
+  <section class="py-16 bg-gradient-to-r from-vertice-green to-vertice-gold">
+    <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-bold text-vertice-white mb-4">
+        Join the VÉRTICE Community
+      </h2>
+      <p class="text-xl text-vertice-white/90 mb-8">
+        Experience the difference that simple, natural nutrition can make
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/products" class="bg-vertice-white text-vertice-green px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors inline-block">
+          Shop Products
+        </a>
+        <a href="/contact" class="border-2 border-vertice-white text-vertice-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-vertice-white hover:text-vertice-green transition-colors inline-block">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </section>
+</Layout>

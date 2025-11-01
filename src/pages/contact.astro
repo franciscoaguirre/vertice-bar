@@ -1,0 +1,243 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+---
+
+<Layout title="Contact VÉRTICE - Get in Touch" description="Contact VÉRTICE for questions about our natural protein bars, orders, or business inquiries. We're here to help!">
+  <Header />
+  
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-b from-vertice-beige to-vertice-white py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-vertice-black mb-6">
+        Get in Touch
+      </h1>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+        Have questions about our products? Need help with an order? We'd love to hear from you.
+      </p>
+    </div>
+  </section>
+  
+  <!-- Contact Options -->
+  <section class="py-16 bg-vertice-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <!-- WhatsApp -->
+        <div class="text-center p-6 bg-green-50 rounded-xl border border-green-200">
+          <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm4.52 7.33l-3.15 3.61c-.14.16-.35.25-.56.25-.18 0-.36-.06-.5-.19l-1.9-1.48c-.3-.23-.72-.18-.95.12-.23.3-.18.72.12.95l1.9 1.48c.5.39 1.12.58 1.74.58.71 0 1.42-.27 1.94-.81l3.15-3.61c.25-.29.22-.73-.07-.98-.29-.25-.73-.22-.98.07z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">WhatsApp</h3>
+          <p class="text-gray-600 mb-4">Quick responses for urgent questions</p>
+          <a href="https://wa.me/59899123456" target="_blank" class="bg-green-500 text-white px-6 py-2 rounded-lg font-medium hover:bg-green-600 transition-colors inline-block">
+            Message Us
+          </a>
+        </div>
+        
+        <!-- Email -->
+        <div class="text-center p-6 bg-blue-50 rounded-xl border border-blue-200">
+          <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">Email</h3>
+          <p class="text-gray-600 mb-4">Detailed inquiries and support</p>
+          <a href="mailto:hello@vertice.uy" class="bg-blue-500 text-white px-6 py-2 rounded-lg font-medium hover:bg-blue-600 transition-colors inline-block">
+            Send Email
+          </a>
+        </div>
+        
+        <!-- Social -->
+        <div class="text-center p-6 bg-purple-50 rounded-xl border border-purple-200">
+          <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">Social Media</h3>
+          <p class="text-gray-600 mb-4">Follow our journey</p>
+          <a href="https://instagram.com/vertice.uy" target="_blank" class="bg-purple-500 text-white px-6 py-2 rounded-lg font-medium hover:bg-purple-600 transition-colors inline-block">
+            Follow Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Form -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-xl shadow-sm p-8">
+        <div class="text-center mb-8">
+          <h2 class="text-3xl font-bold text-vertice-black mb-4">Send Us a Message</h2>
+          <p class="text-gray-600">Fill out the form below and we'll get back to you as soon as possible.</p>
+        </div>
+        
+        <form id="contact-form" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div>
+              <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name *</label>
+              <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                required 
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-vertice-green focus:border-vertice-green"
+                placeholder="Your name"
+              >
+            </div>
+            
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email *</label>
+              <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                required 
+                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-vertice-green focus:border-vertice-green"
+                placeholder="your@email.com"
+              >
+            </div>
+          </div>
+          
+          <div>
+            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+            <select 
+              id="subject" 
+              name="subject" 
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-vertice-green focus:border-vertice-green"
+            >
+              <option value="">Select a subject</option>
+              <option value="product-inquiry">Product Inquiry</option>
+              <option value="order-support">Order Support</option>
+              <option value="nutrition-questions">Nutrition Questions</option>
+              <option value="wholesale">Wholesale/Business</option>
+              <option value="feedback">Feedback</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div>
+            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message *</label>
+            <textarea 
+              id="message" 
+              name="message" 
+              rows="6" 
+              required 
+              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-vertice-green focus:border-vertice-green resize-none"
+              placeholder="Tell us how we can help you..."
+            ></textarea>
+          </div>
+          
+          <div class="flex items-start">
+            <input 
+              type="checkbox" 
+              id="newsletter" 
+              name="newsletter" 
+              class="mt-1 h-4 w-4 text-vertice-green focus:ring-vertice-green border-gray-300 rounded"
+            >
+            <label for="newsletter" class="ml-3 text-sm text-gray-600">
+              I'd like to receive updates about new products and special offers
+            </label>
+          </div>
+          
+          <div>
+            <button 
+              type="submit" 
+              class="w-full md:w-auto bg-vertice-green text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors"
+            >
+              Send Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  
+  <!-- FAQ Section -->
+  <section class="py-16 bg-vertice-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-vertice-black mb-4">Frequently Asked Questions</h2>
+        <p class="text-gray-600">Quick answers to common questions</p>
+      </div>
+      
+      <div class="space-y-6">
+        <div class="bg-gray-50 rounded-lg p-6">
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">📦 How should I store the bars?</h3>
+          <p class="text-gray-600">
+            Store in the freezer for up to 3 months or in the refrigerator for up to 7 days. 
+            Allow 10-15 minutes to thaw before enjoying if frozen.
+          </p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-6">
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">🚚 Do you deliver to all of Montevideo?</h3>
+          <p class="text-gray-600">
+            Yes! We deliver throughout Montevideo. Delivery fee is $200 and we offer morning, 
+            afternoon, and evening time slots.
+          </p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-6">
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">🌱 Are your bars suitable for vegans?</h3>
+          <p class="text-gray-600">
+            Our Almondbite flavor is completely vegan. Our other flavors contain no animal products 
+            but may be processed in facilities that handle dairy.
+          </p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-6">
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">💪 How much protein is in each bar?</h3>
+          <p class="text-gray-600">
+            Each bar contains 25-28g of high-quality protein from pea protein isolate, 
+            providing a complete amino acid profile.
+          </p>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-6">
+          <h3 class="text-lg font-semibold text-vertice-black mb-2">📱 Can I place a custom order?</h3>
+          <p class="text-gray-600">
+            For bulk or custom orders, please contact us directly via WhatsApp or email. 
+            We're happy to discuss special arrangements for businesses or events.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Contact form handling
+  document.getElementById('contact-form')?.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    // Get form data
+    const formData = new FormData(this);
+    const data = Object.fromEntries(formData);
+    
+    // Simple validation
+    if (!data.name || !data.email || !data.message) {
+      alert('Please fill in all required fields.');
+      return;
+    }
+    
+    // Simulate form submission (replace with actual form handling)
+    const submitButton = this.querySelector('button[type="submit"]') as HTMLButtonElement;
+    const originalText = submitButton.textContent;
+    
+    submitButton.textContent = 'Sending...';
+    submitButton.disabled = true;
+    
+    // Simulate API call
+    setTimeout(() => {
+      alert('Thank you for your message! We\'ll get back to you soon.');
+      this.reset();
+      submitButton.textContent = originalText;
+      submitButton.disabled = false;
+    }, 2000);
+  });
+</script>
